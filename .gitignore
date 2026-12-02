@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+transcripts.tar.gz
+*.jsonl
+SUBMIT_PROGRESS.md
+submit-receipt.json
